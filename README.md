@@ -47,7 +47,7 @@ existing papers free) and 5 with the existing checkpoint; retrain only when the 
 
 ## Reproducing the paper
 * Experiments: `scripts/run_uploaded.sh`, `scripts/run_baselines.sh`, `scripts/run_extra_seeds.sh`, `scripts/run_experiments.sh`
-* SciCite: `python run_scicite.py`; MAPLE: `python maple_to_citecraft.py`; OpenAlex topics: `python fetch_openalex_topics.py`
+* SciCite: `python run_scicite.py`; MAPLE: `python maple_to_citecraft.py`
 * Human intent labels: `python make_annotation_templates.py`, then `python merge_annotations.py`
 * Tables and figures: scripts in `analysis/` (run from the repository root with `PYTHONPATH=. python analysis/<script>.py`)
 
