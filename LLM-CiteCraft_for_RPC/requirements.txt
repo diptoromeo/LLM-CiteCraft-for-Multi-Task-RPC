@@ -1,0 +1,13 @@
+# core (training, inference, serving)
+torch>=2.1
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+scipy>=1.10
+matplotlib>=3.8            # figures (analysis/)
+# optional
+sentence-transformers>=2.7 # pre-trained text encoder (e.g. SPECTER); without it use --encoder tfidf-svd
+anthropic>=0.40            # Claude backend for offline annotation
+openai>=1.40               # OpenAI-compatible backend for open-weight LLMs (e.g. vLLM)
+torch_geometric>=2.5       # only for the baseline encoders (baselines.py)
+openpyxl>=3.1              # only for the annotation workbooks
